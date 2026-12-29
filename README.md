@@ -64,3 +64,5 @@ The debug build needs a local `debug.keystore` in the repo root (git-ignored). T
 ## Palette
 
 Butter Yellow `#FFCC29` · Pop Red `#FF3655` · Cream `#FFF7E2` · Teal `#00B8B0` · Ink `#17172D`
+
+Developed by Holagundi Works · [office@hcworks.in](mailto:office@hcworks.in) · Made in Hosapete 🇮🇳
